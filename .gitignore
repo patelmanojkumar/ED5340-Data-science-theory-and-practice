@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Common local data and artifacts
+.DS_Store
+*.csv
+*.xlsx
+*.pkl
+*.model
